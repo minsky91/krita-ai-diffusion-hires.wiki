@@ -35,9 +35,7 @@ Outpainting is performed at 100% Strength (1.0 denoise). The plugin’s function
 
 Again, the standard version of Krita AI struggles with the task, producing heavily blurred output (see sample fragments below) and taking very long generation time: 
 
-![woman viewing the painting - picture outpainting generated regular 3, fragment 1](https://github.com/user-attachments/assets/07c10fc9-4a13-43e6-8d58-b3124253693d) 
-![woman viewing the painting - picture outpainting generated regular 3, fragment 2](https://github.com/user-attachments/assets/8aad6e58-84ae-42b1-b896-4401faeef6de)
-
+![woman viewing the painting - picture outpainting generated regular 3, fragment 1 and 2](https://github.com/user-attachments/assets/19d9a815-37dc-471f-831f-561c68549797)
 
 Krita AI Hires proves much more robust in generating desired (although not always geometrically continuous across the interior) output with lots of meaningful detail, and in a much shorter time (73s vs 1180s for the featured image, roughly a minute+ against 20). Out of many generated variations, I pick the one that looks most realistic. Except for the area where the inpainted painting got expanded to the right by the operation, the outpainted output requires very little work to be completed and incorporated into the canvas. Here’s the final result:  
 

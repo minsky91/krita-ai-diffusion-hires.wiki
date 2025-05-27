@@ -1,1 +1,3 @@
-Welcome to the krita-ai-diffusion wiki!
+# Wiki for Krita AI Hires
+
+You will find here a brief guide to the options available in Krita AI Hires and examples illustrating its differences with the standard edition of Krita AI 
